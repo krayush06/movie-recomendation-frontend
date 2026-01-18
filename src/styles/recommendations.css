@@ -1,0 +1,118 @@
+.recommendations {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.recommendations-header {
+    margin-bottom: 40px;
+}
+
+.recommendations-header h2 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.recommendations-count {
+    color: #6b7280;
+    font-size: 16px;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.movie-card {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    border: 1px solid #e5e7eb;
+    transition: all 0.2s;
+}
+
+.movie-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.movie-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.movie-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.movie-likes {
+    font-size: 14px;
+    color: #ef4444;
+    font-weight: 500;
+}
+
+.movie-genre {
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 20px;
+    padding: 4px 12px;
+    background: #f9fafb;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.like-button {
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    color: #ef4444;
+    border: 1px solid #ef4444;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.liked-button {
+    width: 100%;
+    padding: 12px;
+    background: #ef4444;
+    color: white;
+    border: 1px solid #ef4444;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+
+.like-button:hover {
+    background: #ef4444;
+    color: white;
+}
+
+.loading-state {
+    text-align: center;
+    padding: 60px;
+    color: #6b7280;
+    font-size: 16px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 60px;
+    color: #6b7280;
+    font-size: 16px;
+    background: white;
+    border-radius: 12px;
+    border: 1px dashed #e5e7eb;
+}
